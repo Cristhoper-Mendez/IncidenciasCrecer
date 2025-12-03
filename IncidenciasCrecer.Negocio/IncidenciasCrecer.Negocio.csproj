@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IncidenciasCrecer.Datos\IncidenciasCrecer.Datos.csproj" />
+    <ProjectReference Include="..\IncidenciasCrecer.Entidades\IncidenciasCrecer.Entidades.csproj" />
+  </ItemGroup>
+
+</Project>

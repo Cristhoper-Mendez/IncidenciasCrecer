@@ -1,0 +1,6 @@
+@IncidenciasCrecer.API_HostAddress = http://localhost:5107
+
+GET {{IncidenciasCrecer.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

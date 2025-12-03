@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>fb356b95-bffd-4676-aa71-14e97208566d</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.22.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IncidenciasCrecer.Datos\IncidenciasCrecer.Datos.csproj" />
+    <ProjectReference Include="..\IncidenciasCrecer.Entidades\IncidenciasCrecer.Entidades.csproj" />
+    <ProjectReference Include="..\IncidenciasCrecer.Negocio\IncidenciasCrecer.Negocio.csproj" />
+  </ItemGroup>
+
+</Project>
